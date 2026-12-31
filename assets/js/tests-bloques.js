@@ -4,7 +4,7 @@
    (localStorage «test-general-v1:models-bloque-XX-YY») y el historial de «My progress» (Progreso web) si el alumno entró con su correo. */
 (function () {
   'use strict';
-  var BLOQUES = ["01-05", "06-10"];
+  var BLOQUES = ["01-05", "06-10", "11-15", "16-20"];
   var CLAVE = 'models-bloques-mejor-v1', APROB = 90;
   function leer() { try { return JSON.parse(localStorage.getItem(CLAVE) || '{}') || {}; } catch (e) { return {}; } }
   function anotar(b, pct) {
