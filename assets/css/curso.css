@@ -425,6 +425,11 @@ textarea.campo{resize:vertical}
 .paciente-dice ul{margin:.3rem 0 0}
 
 
+/* medidor parametrizado de tests por bloques */
+.tests-bloques-medidor{margin:.7rem 0 1rem}
+.tests-bloques-medidor-txt{margin:0 0 .3rem;font-weight:700;color:var(--laguna-osc)}
+.tests-bloques-barra{height:10px;background:rgba(38,30,34,.12);border-radius:999px;overflow:hidden;max-width:28rem}
+.tests-bloques-barra i{display:block;height:100%;width:0;background:#2e8b57;border-radius:999px;transition:width .3s}
 /* curso especializado + coming soon + guía + glosario */
 .portada-caja img{object-fit:cover;background:#F6EBF0}
 .tarjeta-u.proxima{opacity:.72;cursor:default;border-style:dashed;pointer-events:none}
